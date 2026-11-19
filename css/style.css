@@ -1,1 +1,80 @@
-/* Här skrivs all din CSS */
+body {
+    margin: 0;
+    background-color: #EAFCE8;
+  }
+  
+  #wrapper {
+    display: grid;
+    width: 100vw;
+    min-height: 100vh;
+  
+    gap: 10px;
+  
+    grid-template-columns: 16vw 42vw 42vw;
+  
+    grid-template-rows:
+      20vh
+      25vh
+      25vh
+      25vh
+      25vh;
+  
+    grid-template-areas:
+      "nav header header"
+      "nav text1 text2"
+      "nav textochbild1 textochbild1"
+      "nav bild bild"
+      "nav footer footer";
+  }
+  
+  nav {
+    grid-area: nav;
+    background-color: #7D2F2F;
+    text-align: center;
+  }
+  
+  header {
+    grid-area: header;
+    background-color: pink;
+    margin: 0;
+    position: relative;
+    left: -10px;
+    width: calc(84vw + 10px);
+  }
+  
+  .text1 {
+    grid-area: text1;
+    background-color: #FDEEF5;
+    border-radius: 15px;
+    border: 4px solid #4A152C;
+  }
+  
+  .text2 {
+    grid-area: text2;
+    background-color: #FDEEF5;
+    border-radius: 15px;
+    border: 4px solid #4A152C;
+  }
+  
+  .textochbild1 {
+    grid-area: textochbild1;
+    background-color: #FDEEF5;
+    border-radius: 15px;
+    border: 4px solid #4A152C;
+  }
+  
+  .bild {
+    grid-area: bild;
+    background-color: #FDEEF5;
+    border-radius: 15px;
+    border: 4px solid #4A152C;
+  }
+  
+  footer {
+    grid-area: footer;
+    background-color: #FDEEF5;
+    border: 4px solid #4A152C;
+    border-radius: 15px;
+  }
+
+  
