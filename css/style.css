@@ -1,24 +1,25 @@
 body {
-    margin: 0;
-    background-color: #EAFCE8;
-  }
+  background-image: url("../img/candycane.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin: 0;
+}
   
   #wrapper {
     display: grid;
     width: 100vw;
     min-height: 100vh;
-  
-    gap: 10px;
-  
-    grid-template-columns: 16vw 42vw 42vw;
-  
+    row-gap: 60px;     
+    column-gap: 10px;   
+    grid-template-columns: 12vw 44vw 44vw;
     grid-template-rows:
-      20vh
+      12vh
       25vh
       25vh
       25vh
-      25vh;
-  
+      12vh;
     grid-template-areas:
       "nav header header"
       "nav text1 text2"
@@ -39,7 +40,7 @@ body {
     margin: 0;
     position: relative;
     left: -10px;
-    width: calc(84vw + 10px);
+    width: calc(88vw + 10px);
   }
   
   .text1 {
