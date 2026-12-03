@@ -1,3 +1,4 @@
+
 body {
   background-image: url("../img/candycane.jpg");
   background-size: cover;
@@ -6,76 +7,123 @@ body {
   min-height: 100vh;
   margin: 0;
 }
-  
-  #wrapper {
-    display: grid;
-    width: 100vw;
-    min-height: 100vh;
-    row-gap: 60px;     
-    column-gap: 10px;   
-    grid-template-columns: 12vw 44vw 44vw;
-    grid-template-rows:
-      12vh
-      25vh
-      25vh
-      25vh
-      12vh;
-    grid-template-areas:
-      "nav header header"
-      "nav text1 text2"
-      "nav textochbild1 textochbild1"
-      "nav bild bild"
-      "nav footer footer";
-  }
-  
-  nav {
-    grid-area: nav;
-    background-color: #7D2F2F;
-    text-align: center;
-  }
-  
-  header {
-    grid-area: header;
-    background-color: pink;
-    margin: 0;
-    position: relative;
-    left: -10px;
-    width: calc(88vw + 10px);
-  }
-  
-  .text1 {
-    grid-area: text1;
-    background-color: #FDEEF5;
-    border-radius: 15px;
-    border: 4px solid #4A152C;
-  }
-  
-  .text2 {
-    grid-area: text2;
-    background-color: #FDEEF5;
-    border-radius: 15px;
-    border: 4px solid #4A152C;
-  }
-  
-  .textochbild1 {
-    grid-area: textochbild1;
-    background-color: #FDEEF5;
-    border-radius: 15px;
-    border: 4px solid #4A152C;
-  }
-  
-  .bild {
-    grid-area: bild;
-    background-color: #FDEEF5;
-    border-radius: 15px;
-    border: 4px solid #4A152C;
-  }
-  
-  footer {
-    grid-area: footer;
-    background-color: #FDEEF5;
-    border: 4px solid #4A152C;
-    border-radius: 15px;
-  }
 
-  
+#wrapper {
+  display: grid;
+  width: 100vw;
+  height: 100vh;
+  grid-template-columns: 12vw 44vw 44vw;
+  grid-template-rows: 12vh 76vh 12vh;
+  grid-template-areas:
+    "nav header header"
+    "nav mn mn"
+    "nav footer footer";
+  overflow: hidden;
+}
+
+main {
+  display: grid;
+  grid-template-areas:
+    "text1 text2"
+    "textochbild1 textochbild1"
+    "bild bild";
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 40vh 30vh 50vh;
+  grid-area: mn;
+  row-gap: 75px;
+  column-gap: 2.5px;
+  box-sizing: border-box;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  overflow-y: auto;
+  padding: 0;
+  align-content: start;
+}
+
+nav {
+  grid-area: nav;
+  background-color: #7D2F2F;
+  text-align: center;
+}
+
+header {
+  grid-area: header;
+  background-color: pink;
+  margin: 0;
+}
+
+.text1,
+.text2,
+.textochbild1,
+.bild {
+  background-color: #FDEEF5;
+  border-radius: 15px;
+  border: 2px solid #4A152C;
+  padding: 25px;
+  box-sizing: border-box;
+
+  min-height: 0;
+  min-width: 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.text1 {
+  grid-area: text1;
+  max-height: 500px;
+}
+
+.text2 {
+  grid-area: text2;
+  max-height: 500px;
+
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.text2 h2,
+.text2 p {
+  flex-shrink: 0;
+}
+
+.bild-scroll {
+  flex: 1;
+  min-height: 0;
+}
+
+.text2 img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto 0;
+  border-radius: 10px;
+}
+
+.textochbild1 {
+  grid-area: textochbild1;
+}
+
+.bild {
+  grid-area: bild;
+}
+
+.sortiment-text {
+  min-width: 0;
+}
+
+.sortiment-bilder img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+footer {
+  grid-area: footer;
+  background-color: #4A152C;
+  min-height: 0;
+}
